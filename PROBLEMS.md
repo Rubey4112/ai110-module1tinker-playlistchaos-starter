@@ -1,0 +1,5 @@
+- No partial match in search. I.e. searching AC doesn't find AC/DC.
+- Hype ratio is constantly 1.00 eventhough there are non hype songs in the playlist.
+- Low energy music get added to the hype playlist if it is the user favorite genre.
+- Total energy calculation for Average energy is wrong.
+- Chill keyword detection is check is not normalized to be lower case (title are intentionally store using their default un-loweredcase)
