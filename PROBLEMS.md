@@ -3,3 +3,4 @@
 - Low energy music get added to the hype playlist if it is the user favorite genre.
 - Total energy calculation for Average energy is wrong.
 - Chill keyword detection is check is not normalized to be lower case (title are intentionally store using their default un-loweredcase)
+- lucky_pick crashes on an empty playlist instead of returning None
